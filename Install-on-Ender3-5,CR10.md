@@ -23,9 +23,11 @@ download the stock firmware. for example ender3 https://github.com/Creality3DPri
 
 `#define FIL_RUNOUT_PIN  5`
 
-3. Click the forward arrow in the top left of the Arduino IDE. This will compile and upload the firmware
+3. Connect your printer to your PC with usb line.
 
-4. Check if the filament pin works by send gcode command `M119`
+4. Click the forward arrow in the top left of the Arduino IDE. This will compile and upload the firmware
+
+5. Check if the filament pin works by send gcode command `M119`
 ```c
 Reporting endstop status
 x_min: TRIGGERED
