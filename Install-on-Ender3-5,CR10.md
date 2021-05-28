@@ -2,13 +2,35 @@
 ## Install software for filament sensor on control board
 
 ## Burn Bootloader
+ 
+![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/filament/brun_boot.jpg)
+
  we need to add board info for the Sanguino board used in the Ender-3 to the Arduino software. Navigate to the Arduino preferences from the menu bar and paste the following URL into the "Additional Boards Manager URLs" section https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json  Board URL Location
 
 install USBasp driver zadig-2.4.exe
 
-![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/filament/brun_boot.jpg)
+
 
 ## Flash firmware
 
-download the stock firmware for example ender3 https://github.com/Creality3DPrinting/Ender-3
+download the stock firmware. for example ender3 https://github.com/Creality3DPrinting/Ender-3
 
+1. Enable filament runout sensor in Configuration.h
+
+`#define FILAMENT_RUNOUT_SENSOR`
+
+2. Define filament runout sensor pin in pins_MELZI_CREALITY.h
+
+`#define FIL_RUNOUT_PIN  5`
+
+3. Click the forward arrow in the top left of the Arduino IDE. This will compile and upload the firmware
+
+4. Check if the filament pin works by send gcode command `M119`
+```c
+Reporting endstop status
+x_min: TRIGGERED
+y_min: TRIGGERED
+z_min: TRIGGERED
+filament: TRIGGERED
+ok
+```
