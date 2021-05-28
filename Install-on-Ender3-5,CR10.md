@@ -5,10 +5,12 @@
  
 ![](https://gitee.com/markyue/pandapi_wiki/raw/master/imges/filament/brun_boot.jpg)
 
- we need to add board info for the Sanguino board used in the Ender-3 to the Arduino software. Navigate to the Arduino preferences from the menu bar and paste the following URL into the "Additional Boards Manager URLs" section https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json  Board URL Location
+Install USBasp driver [Zadig](https://zadig.akeo.ie/)
 
-install USBasp driver zadig-2.4.exe
+ We need to add board info for the Sanguino board used in the Ender-3 to the Arduino software. Navigate to the Arduino preferences from the menu bar and paste the following URL into the "Additional Boards Manager URLs" section https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json  Board URL Location
 
+
+about more you can refer to [Firmware Flash Guide](https://github.com/Jonathan-F-Bell/Ender-3-Ultimate/blob/master/Guides/Firmware-Flash-Guide.md)
 
 
 ## Flash firmware
